@@ -8,7 +8,9 @@ patient the model has never seen, reads its gene activity, and predicts:
 
 You can guess first, then reveal the real diagnosis, and see which genes decided it.
 
-![The app showing a sample's gene barcode and predictions](docs/screenshot.png)
+**[Try the live app](https://01a2a30b-31d4-41ae-d77d-e8c6a856797b.share.connect.posit.cloud/)** (it may take a few seconds to wake up)
+
+[![The app showing a sample's gene barcode and predictions](docs/screenshot.png)](https://01a2a30b-31d4-41ae-d77d-e8c6a856797b.share.connect.posit.cloud/)
 
 ## Results
 
