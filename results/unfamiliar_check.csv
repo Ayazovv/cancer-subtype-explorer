@@ -1,0 +1,4 @@
+"test","share"
+"Held-out samples flagged by mistake",0.00747663551401869
+"Lung samples flagged when lung was hidden",0.827586206896552
+"Breast samples flagged when breast was hidden",0.872576177285319

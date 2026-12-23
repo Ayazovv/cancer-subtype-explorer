@@ -1,0 +1,31 @@
+"truth","study","patient","diagnosis","answer","confidence","subtype","warned","unfamiliarity","million_reads"
+"Lung cancer","CPTAC-3","C3N-03063","Adenocarcinoma, NOS","Lung cancer",0.972,"Proximal-inflammatory",FALSE,1.048,36.1
+"Lung cancer","CPTAC-3","C3N-01021","Adenocarcinoma, NOS","Lung cancer",0.974,"Terminal respiratory unit",FALSE,0.893,39.6
+"Lung cancer","CPTAC-3","C3N-04168","Adenocarcinoma, NOS","Lung cancer",0.985,"Proximal-inflammatory",FALSE,1.052,27.5
+"Lung cancer","CPTAC-3","C3N-02588","Adenocarcinoma, NOS","Lung cancer",0.999,"Proximal-inflammatory",FALSE,1.273,40.2
+"Lung cancer","CPTAC-3","C3N-01405","Adenocarcinoma, NOS","Lung cancer",0.994,"Proximal-inflammatory",FALSE,1.09,34
+"Lung cancer","CPTAC-3","C3N-01408","Adenocarcinoma, NOS","Lung cancer",0.999,"Terminal respiratory unit",FALSE,1.037,28.1
+"Lung cancer","CPTAC-3","C3N-02088","Adenocarcinoma, NOS","Lung cancer",0.997,"Proximal-inflammatory",FALSE,0.99,41.3
+"Lung cancer","CPTAC-3","C3N-01024","Adenocarcinoma, NOS","Lung cancer",0.998,"Proximal-inflammatory",FALSE,1.118,31.5
+"Normal lung","CPTAC-3","C3N-01025","Squamous cell carcinoma, NOS","Normal lung",0.844,NA,FALSE,0.737,42.8
+"Normal lung","CPTAC-3","C3N-01846","Squamous cell carcinoma, NOS","Normal lung",0.487,NA,FALSE,0.866,38.9
+"Normal lung","CPTAC-3","C3N-04157","Adenocarcinoma, NOS","Normal lung",0.77,NA,FALSE,0.723,27.5
+"Normal lung","CPTAC-3","C3L-01884","Squamous cell carcinoma, NOS","Normal lung",0.641,NA,FALSE,0.843,25.3
+"Breast cancer","CPTAC-2","14BR014","Infiltrating duct carcinoma, NOS","Breast cancer",0.994,"Luminal A",FALSE,1.051,21.2
+"Breast cancer","CPTAC-2","01BR032","Infiltrating duct carcinoma, NOS","Breast cancer",0.989,"Luminal B",FALSE,1.464,22.7
+"Breast cancer","CPTAC-2","03BR010","Infiltrating lobular carcinoma, NOS","Breast cancer",0.998,"Luminal A",FALSE,1.228,21.8
+"Breast cancer","CPTAC-2","03BR006","Infiltrating duct carcinoma, NOS","Breast cancer",0.992,"Basal-like",FALSE,1.174,28
+"Breast cancer","CPTAC-2","05BR044","Infiltrating duct carcinoma, NOS","Breast cancer",0.987,"HER2-enriched",FALSE,1.197,27.2
+"Breast cancer","CPTAC-2","11BR016","Infiltrating duct carcinoma, NOS","Breast cancer",0.969,"Basal-like",FALSE,1.074,23.2
+"Breast cancer","CPTAC-2","20BR001","Infiltrating duct carcinoma, NOS","Breast cancer",0.994,"Luminal A",FALSE,1.526,23.3
+"Breast cancer","CPTAC-2","09BR005","Infiltrating duct carcinoma, NOS","Breast cancer",0.998,"Luminal A",FALSE,1.093,23.6
+"Colon cancer","TCGA-COAD","TCGA-A6-6780","Mucinous adenocarcinoma","Lung cancer",0.954,"Proximal-inflammatory",TRUE,1.727,54.3
+"Colon cancer","TCGA-COAD","TCGA-CM-5868","Adenocarcinoma, NOS","Lung cancer",0.634,"Proximal-proliferative",TRUE,1.755,54.6
+"Colon cancer","TCGA-COAD","TCGA-CM-6165","Adenocarcinoma, NOS","Lung cancer",0.756,"Proximal-proliferative",TRUE,1.726,37.5
+"Prostate cancer","TCGA-PRAD","TCGA-HC-A48F","Adenocarcinoma, NOS","Breast cancer",0.872,"Luminal A",TRUE,1.942,46.9
+"Prostate cancer","TCGA-PRAD","TCGA-EJ-7321","Acinar cell carcinoma","Breast cancer",0.905,"Luminal A",TRUE,1.863,47.9
+"Prostate cancer","TCGA-PRAD","TCGA-KK-A8IH","Adenocarcinoma, NOS","Breast cancer",0.792,"Luminal A",TRUE,1.855,29.9
+"Liver cancer","TCGA-LIHC","TCGA-G3-A25X","Hepatocellular carcinoma, NOS","Lung cancer",0.73,"Proximal-proliferative",TRUE,1.913,50.2
+"Liver cancer","TCGA-LIHC","TCGA-DD-AADS","Hepatocellular carcinoma, NOS","Breast cancer",0.708,"Basal-like",TRUE,2.202,35.9
+"Kidney cancer","TCGA-KIRC","TCGA-CJ-4639","Clear cell adenocarcinoma, NOS","Breast cancer",0.519,"Basal-like",TRUE,1.969,34.9
+"Kidney cancer","TCGA-KIRC","TCGA-BP-4964","Clear cell adenocarcinoma, NOS","Lung cancer",0.549,"Proximal-inflammatory",TRUE,1.917,73.7

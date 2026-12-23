@@ -1,0 +1,7 @@
+cache/
+.DS_Store
+.Rhistory
+.RData
+Rplots.pdf
+rsconnect/
+__pycache__/
